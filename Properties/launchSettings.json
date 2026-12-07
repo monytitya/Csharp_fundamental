@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Csharp_fundamental": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+D:\C#_VBDotnet\Csharp_fundamental\Csharp_fundamental\bin\Debug\net10.0\Csharp_fundamental.exe
+D:\C#_VBDotnet\Csharp_fundamental\Csharp_fundamental\bin\Debug\net10.0\Csharp_fundamental.deps.json
+D:\C#_VBDotnet\Csharp_fundamental\Csharp_fundamental\bin\Debug\net10.0\Csharp_fundamental.runtimeconfig.json
+D:\C#_VBDotnet\Csharp_fundamental\Csharp_fundamental\bin\Debug\net10.0\Csharp_fundamental.dll
+D:\C#_VBDotnet\Csharp_fundamental\Csharp_fundamental\bin\Debug\net10.0\Csharp_fundamental.pdb
+D:\C#_VBDotnet\Csharp_fundamental\Csharp_fundamental\obj\Debug\net10.0\Csharp_fundamental.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#_VBDotnet\Csharp_fundamental\Csharp_fundamental\obj\Debug\net10.0\Csharp_fundamental.AssemblyInfoInputs.cache
+D:\C#_VBDotnet\Csharp_fundamental\Csharp_fundamental\obj\Debug\net10.0\Csharp_fundamental.AssemblyInfo.cs
+D:\C#_VBDotnet\Csharp_fundamental\Csharp_fundamental\obj\Debug\net10.0\Csharp_fundamental.csproj.CoreCompileInputs.cache
+D:\C#_VBDotnet\Csharp_fundamental\Csharp_fundamental\obj\Debug\net10.0\Csharp_fundamental.dll
+D:\C#_VBDotnet\Csharp_fundamental\Csharp_fundamental\obj\Debug\net10.0\refint\Csharp_fundamental.dll
+D:\C#_VBDotnet\Csharp_fundamental\Csharp_fundamental\obj\Debug\net10.0\Csharp_fundamental.pdb
+D:\C#_VBDotnet\Csharp_fundamental\Csharp_fundamental\obj\Debug\net10.0\Csharp_fundamental.genruntimeconfig.cache
+D:\C#_VBDotnet\Csharp_fundamental\Csharp_fundamental\obj\Debug\net10.0\ref\Csharp_fundamental.dll
+D:\C#_VBDotnet\Csharp_fundamental\Csharp_fundamental\obj\Debug\net10.0\Csharp_f.F2BBB751.Up2Date
